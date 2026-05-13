@@ -1,0 +1,13 @@
+# Logs
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor folders
+.vscode
+.idea
+
+# OS files
+Thumbs.db
+Desktop.ini
